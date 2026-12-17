@@ -69,7 +69,7 @@ Canadian University of Bangladesh
 - **Portfolio:** [https://yafi0x.github.io/](https://yafi0x.github.io/)
 - **GitHub:** [https://github.com/yafi0x](https://github.com/yafi0x)
 - **LinkedIn:** [https://www.linkedin.com/in/yafi-sheikh/](https://www.linkedin.com/in/yafi-sheikh/)
-- **Email:** [yafisheikharaf@gmail.com](mailto\:yafisheikharaf@gmail.com)
+- **Email:** [yafisheikharaf@gmail.com](mailto:yafisheikharaf@gmail.com)
 
 ---
 
