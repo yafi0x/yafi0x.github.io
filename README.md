@@ -1,10 +1,17 @@
 # YAFI0X — Cybersecurity Portfolio
 
-\<p align="center">   \<img src="[https://yafi0x.github.io/assets/banner.png](https://yafi0x.github.io/assets/banner.png)" alt="YAFI0X Cybersecurity Banner" width="100%"> \</p>
 
-\<h3 align="center">Aspiring Cybersecurity Professional | CSE Student\</h3>
+<p align="center">
+  <img src="https://yafi0x.github.io/assets/banner.png" alt="YAFI0X Cybersecurity Banner" width="100%">
+</p>
 
-\<p align="center">   \<a href="[https://yafi0x.github.io/](https://yafi0x.github.io/)">Portfolio\</a> •   \<a href="[https://github.com/yafi0x](https://github.com/yafi0x)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/yafi-sheikh/](https://www.linkedin.com/in/yafi-sheikh/)">LinkedIn\</a> \</p>
+<h3 align="center">Aspiring Cybersecurity Professional | CSE Student</h3>
+
+<p align="center">
+  <a href="https://yafi0x.github.io/">Portfolio</a> •
+  <a href="https://github.com/yafi0x">GitHub</a> •
+  <a href="https://www.linkedin.com/in/yafi-sheikh/">LinkedIn</a>
+</p>
 
 ---
 
