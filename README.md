@@ -66,6 +66,6 @@ Canadian University of Bangladesh
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning continuously. Practicing responsibly. Building securely.\</i>
-\</p>
+<p align="center">
+  <em>Learning continuously. Practicing responsibly. Building securely.</em>
+</p>
