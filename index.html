@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAFI0X | Cybersecurity Portfolio</title>
+<meta name="description" content="YAFI0X (Yafi Sheikh): cybersecurity portfolio focused on penetration testing and security analysis / SOC. Based in Dhaka, Bangladesh.">
+<meta name="author" content="Yafi Sheikh">
+<meta name="theme-color" content="#070b10">
+<meta property="og:title" content="YAFI0X | Cybersecurity Portfolio">
+<meta property="og:description" content="Penetration Testing | Security Analysis">
+<meta property="og:image" content="assets/banner.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="logo" href="#home" aria-label="YAFI0X home"><span>0x</span>yafi0x</a>
+  <button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="hero-banner" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="prompt">yafi0x@kali:~$ whoami</p>
+      <h1>YAFI0X</h1>
+      <p class="role">Penetration Testing | Security Analysis</p>
+      <p class="headline">Finding weaknesses before attackers do, and spotting attackers before they do damage.</p>
+      <p class="lead">I'm Yafi Sheikh, a cybersecurity professional based in Dhaka, Bangladesh. My work covers offensive security testing and defensive monitoring, two sides of the same goal: secure systems and networks.</p>
+      <div class="btns"><a class="btn primary" href="#projects">View Projects</a><a class="btn" href="#contact">Contact Me</a></div>
+    </div>
+    <svg class="topo" viewBox="0 0 400 340" role="img" aria-label="Network topology diagram">
+      <g class="links" stroke="#1f3a4a" stroke-width="1.5" fill="none">
+        <path d="M200 170 80 70M200 170 330 60M200 170 70 250M200 170 340 240M200 170 200 40M200 170 200 305M80 70 200 40M330 60 200 40M70 250 200 305M340 240 200 305"/>
+      </g>
+      <g class="flow" stroke="#39ff88" stroke-width="1.5" fill="none" stroke-dasharray="4 10"><path d="M200 170 80 70M200 170 340 240M200 170 200 305"/></g>
+      <g fill="#0d141c" stroke-width="2">
+        <circle cx="80" cy="70" r="14" stroke="#22d3ee"/><circle cx="330" cy="60" r="14" stroke="#22d3ee"/>
+        <circle cx="70" cy="250" r="14" stroke="#22d3ee"/><circle cx="340" cy="240" r="14" stroke="#22d3ee"/>
+        <circle cx="200" cy="40" r="11" stroke="#39ff88"/><circle cx="200" cy="305" r="11" stroke="#39ff88"/>
+        <circle cx="200" cy="170" r="30" stroke="#39ff88"/>
+      </g>
+      <path d="M200 156 213 161v10c0 8-5 13-13 16-8-3-13-8-13-16v-10z" fill="none" stroke="#39ff88" stroke-width="2"/>
+    </svg>
+  </div>
+</section>
+
+<section id="about" class="wrap sec">
+  <h2>About</h2>
+  <div class="two">
+    <p>I work at the intersection of computer systems, networks, and security research. My focus is understanding how systems are built, how they fail, and how those failures can be found and contained.</p>
+    <p>I approach security from both directions: offensive testing to uncover weaknesses, and analysis and monitoring to detect and respond to threats. All testing is performed in authorized, controlled environments.</p>
+  </div>
+</section>
+
+<section id="expertise" class="wrap sec">
+  <h2>Security expertise</h2>
+  <div class="domain pt">
+    <div class="dhead"><h3>Penetration Testing</h3><p>Offensive security: finding and validating weaknesses the way an attacker would, within an authorized scope.</p></div>
+    <div class="cards">
+      <article class="card"><h4>Reconnaissance</h4><p>Gathering information on a target's hosts, services, and exposure before testing begins.</p><div class="tags"><span>OSINT</span><span>DNS enumeration</span></div></article>
+      <article class="card"><h4>Network scanning</h4><p>Mapping live hosts, open ports, and running services to define the attack surface.</p><div class="tags"><span>Nmap</span></div></article>
+      <article class="card"><h4>Vulnerability assessment</h4><p>Identifying weaknesses in systems and services, then ranking them by severity and risk.</p><div class="tags"><span>CVE / CVSS</span></div></article>
+      <article class="card"><h4>Web application security</h4><p>Testing web apps for flaws such as injection, broken access control, and misconfiguration.</p><div class="tags"><span>OWASP Top 10</span><span>HTTP/HTTPS</span></div></article>
+      <article class="card"><h4>Ethical hacking labs</h4><p>Practicing offensive techniques in isolated, authorized environments built for the purpose.</p><div class="tags"><span>Kali Linux</span><span>VirtualBox</span></div></article>
+    </div>
+  </div>
+  <div class="domain soc">
+    <div class="dhead"><h3>Security Analysis / SOC</h3><p>Defensive security: detecting suspicious activity, investigating it, and supporting an effective response.</p></div>
+    <div class="cards">
+      <article class="card"><h4>Threat detection</h4><p>Recognizing indicators of compromise and abnormal behavior across hosts and networks.</p><div class="tags"><span>IOCs</span></div></article>
+      <article class="card"><h4>Log analysis</h4><p>Reviewing system, application, and network logs to reconstruct events and surface anomalies.</p><div class="tags"><span>Linux logs</span></div></article>
+      <article class="card"><h4>Network traffic analysis</h4><p>Inspecting packet captures to understand communications and identify misuse.</p><div class="tags"><span>Wireshark</span><span>TCP/IP</span><span>DNS</span></div></article>
+      <article class="card"><h4>Incident response fundamentals</h4><p>The core cycle: identify, contain, eradicate, recover, and document what happened.</p></article>
+      <article class="card"><h4>Security monitoring</h4><p>Maintaining continuous visibility into assets and alerts so issues are caught early.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="wrap sec">
+  <h2>Tools &amp; technologies</h2>
+  <ul class="tools">
+    <li><b>Linux / Kali Linux</b><span>Primary working environment</span></li>
+    <li><b>Nmap</b><span>Network discovery and scanning</span></li>
+    <li><b>Wireshark</b><span>Packet capture and analysis</span></li>
+    <li><b>Python</b><span>Scripting and automation</span></li>
+    <li><b>C++</b><span>Systems-level programming</span></li>
+    <li><b>Git / GitHub</b><span>Version control and publishing</span></li>
+    <li><b>VirtualBox</b><span>Isolated lab environments</span></li>
+    <li><b>Networking</b><span>TCP/IP, DNS, HTTP/HTTPS</span></li>
+  </ul>
+</section>
+
+<section id="projects" class="wrap sec">
+  <h2>Projects &amp; practical work</h2>
+  <div class="cards" id="projectGrid"></div>
+</section>
+
+<section id="education" class="wrap sec">
+  <h2>Education &amp; certifications</h2>
+  <div class="two">
+    <article class="panel"><h3>Education</h3><p>BSc in Computer Science and Engineering<br><strong>Canadian University of Bangladesh</strong></p></article>
+    <article class="panel"><h3>Certifications</h3><ul id="certs"></ul></article>
+  </div>
+</section>
+
+<section id="contact" class="wrap sec">
+  <div class="panel cta">
+    <h2>Get in touch</h2>
+    <p>For security work, collaboration, or professional opportunities, reach out through any channel below.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=yafisheikharaf@gmail.com">yafisheikharaf@gmail.com</a>
+      <a class="btn" href="https://github.com/yafi0x" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/yafi-sheikh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot wrap"><span>&copy; <span id="yr">2026</span> Yafi Sheikh (YAFI0X). Dhaka, Bangladesh.</span><span>Penetration Testing | Security Analysis</span></footer>
+<button class="top" id="top" aria-label="Back to top">&#8593;</button>
+<script src="script.js"></script>
+</body>
+</html>
