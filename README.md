@@ -1,11 +1,11 @@
-# Yafi Sheikh — Personal Portfolio
+# Yafi Sheikh — Cybersecurity & Software Development Portfolio
 
 <p align="center">
   <img src="assets/banner.png" alt="Yafi Sheikh — Cybersecurity Portfolio" width="100%">
 </p>
 
 <p align="center">
-  <strong>CSE Student | Cybersecurity Learner | Aspiring Penetration Tester & Security Analyst</strong>
+  <strong>CSE Student | Aspiring Penetration Tester &amp; Security Analyst</strong>
 </p>
 
 <p align="center">
@@ -18,23 +18,27 @@
 
 I'm Yafi Sheikh, a Computer Science and Engineering student from Bangladesh interested in cybersecurity, software development, and computer networks.
 
-This website presents my background, current learning areas, and practical projects. It is a static website built with HTML, CSS, and vanilla JavaScript.
+This portfolio presents my programming skills, cybersecurity knowledge, tools, and practical projects. I have working knowledge and hands-on experience in these areas and continue to improve through projects, coursework, and authorized lab practice.
 
-## Featured Project
+## Skills
 
-### [ReconX — Reconnaissance Toolkit](https://github.com/yafi0x/ReconX)
+- **Programming:** Python, C++, JavaScript, HTML, CSS, JSON, SQL, SQLite, object-oriented programming.
+- **Cybersecurity:** Linux administration and networking, network discovery and enumeration, Python automation for security tasks, web application security, vulnerability assessment, security monitoring and log analysis, and practical penetration testing in authorized labs.
+- **Tools:** Nmap, Wireshark, Kali Linux, Windows, PowerShell, VirtualBox, Git, GitHub, and PySide6.
+- **Protocols & concepts:** TCP/IP, DNS, HTTP/HTTPS, TLS, reconnaissance, security headers, and security reporting.
 
-A Python-based toolkit for DNS and WHOIS lookups, passive Certificate Transparency subdomain discovery, TLS inspection, HTTPS security-header checks, and web technology fingerprinting. It includes CLI and PySide6 desktop interfaces with JSON and HTML reports.
+## Projects
 
-## Technology
+- **[ReconX](https://github.com/yafi0x/ReconX):** Python reconnaissance and automation toolkit with CLI and PySide6 desktop interfaces, multiple Certificate Transparency providers, TLS inspection, security-header analysis, and JSON/HTML reports.
+- **Travel Agency Management System:** Completed software development project.
+- **Library & Student Management Systems:** Application projects currently in progress.
+- **[Personal Portfolio Website](https://yafi0x.github.io/):** Responsive website built with HTML, CSS, and JavaScript.
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
+## Education
+
+BSc in Computer Science and Engineering — Canadian University of Bangladesh.
 
 ## Run Locally
-
-Clone the repository:
 
 ```bash
 git clone https://github.com/yafi0x/yafi0x.github.io.git
@@ -48,8 +52,8 @@ Open `index.html` in a browser. No build step or package installation is require
 - **Portfolio:** https://yafi0x.github.io/
 - **GitHub:** https://github.com/yafi0x
 - **LinkedIn:** https://www.linkedin.com/in/yafi-sheikh/
-- **Email:** [arafsheikh14325@gmail.com](mailto:arafsheikh14325@gmail.com)
+- **Email:** [Contact me](mailto:arafsheikh14325@gmail.com)
 
 ---
 
-<p align="center"><em>Learning continuously. Building practically. Practicing responsibly.</em></p>
+<p align="center"><em>Learn continuously. Build practically. Practice responsibly.</em></p>
