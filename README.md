@@ -1,78 +1,55 @@
-# YAFI0X — Cybersecurity Portfolio
-
+# Yafi Sheikh — Personal Portfolio
 
 <p align="center">
-  <img src="https://yafi0x.github.io/assets/banner.png" alt="YAFI0X Cybersecurity Banner" width="100%">
+  <img src="assets/banner.png" alt="Yafi Sheikh — Cybersecurity Portfolio" width="100%">
 </p>
 
-<h3 align="center">Aspiring Cybersecurity Professional | CSE Student</h3>
+<p align="center">
+  <strong>CSE Student | Cybersecurity Learner | Aspiring Penetration Tester</strong>
+</p>
 
 <p align="center">
-  <a href="https://yafi0x.github.io/">Portfolio</a> •
+  <a href="https://yafi0x.github.io/">Live Portfolio</a> •
   <a href="https://github.com/yafi0x">GitHub</a> •
   <a href="https://www.linkedin.com/in/yafi-sheikh/">LinkedIn</a>
 </p>
 
----
+## About
 
-## About Me
+I'm Yafi Sheikh, a Computer Science and Engineering student from Bangladesh interested in cybersecurity, software development, and computer networks.
 
-Hi, I'm **Yafi Sheikh**, a Computer Science and Engineering student from Dhaka, Bangladesh, building my skills in cybersecurity and software development.
+This website presents my background, current learning areas, and practical projects. It is a static website built with HTML, CSS, and vanilla JavaScript.
 
-I'm currently exploring both offensive and defensive security, with an interest in understanding how systems work, identifying vulnerabilities, and improving security.
+## Featured Project
 
-My current learning journey includes:
+### [ReconX — Reconnaissance Toolkit](https://github.com/yafi0x/ReconX)
 
-- Ethical hacking and penetration testing fundamentals
-- Linux and Kali Linux
-- Computer networking and TCP/IP
-- Network reconnaissance and vulnerability assessment
-- Security analysis and packet inspection
-- Python scripting and automation
+A Python-based toolkit for DNS and WHOIS lookups, passive Certificate Transparency subdomain discovery, TLS inspection, HTTPS security-header checks, and web technology fingerprinting. It includes CLI and PySide6 desktop interfaces with JSON and HTML reports.
 
-## Areas of Interest
+## Technology
 
-| Area                | Focus                                              |
-| ------------------- | -------------------------------------------------- |
-| Penetration Testing | Reconnaissance, scanning, vulnerability assessment |
-| Network Security    | TCP/IP, DNS, network discovery                     |
-| Security Analysis   | Log analysis, packet inspection, threat detection  |
-| Linux               | Linux administration and command-line fundamentals |
-| Programming         | Python and C++                                     |
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
-## Tools & Technologies
+## Run Locally
 
-- **Operating Systems:** Linux, Kali Linux, Windows
-- **Networking:** TCP/IP, DNS, HTTP/HTTPS
-- **Security Tools:** Nmap, Wireshark
-- **Programming:** Python, C++
-- **Development:** Git, GitHub, VS Code
-- **Virtualization:** Oracle VirtualBox
+Clone the repository:
 
-*Tools listed represent my current learning and practice environment, not professional proficiency in every tool.*
+```bash
+git clone https://github.com/yafi0x/yafi0x.github.io.git
+cd yafi0x.github.io
+```
 
-## Projects & Labs
+Open `index.html` in a browser. No build step or package installation is required.
 
-I'm building practical experience through controlled labs, exercises, and personal projects.
+## Contact
 
-Project documentation and write-ups will be added here as I complete them.
-
-All security testing is conducted in authorized environments.
-
-## Education
-
-**BSc in Computer Science and Engineering**
-Canadian University of Bangladesh
-
-## Connect With Me
-
-- **Portfolio:** [https://yafi0x.github.io/](https://yafi0x.github.io/)
-- **GitHub:** [https://github.com/yafi0x](https://github.com/yafi0x)
-- **LinkedIn:** [https://www.linkedin.com/in/yafi-sheikh/](https://www.linkedin.com/in/yafi-sheikh/)
-- **Email:** [yafisheikharaf@gmail.com](mailto:yafisheikharaf@gmail.com)
+- **Portfolio:** https://yafi0x.github.io/
+- **GitHub:** https://github.com/yafi0x
+- **LinkedIn:** https://www.linkedin.com/in/yafi-sheikh/
+- **Email:** [arafsheikh14325@gmail.com](mailto:arafsheikh14325@gmail.com)
 
 ---
 
-<p align="center">
-  <em>Learning continuously. Practicing responsibly. Building securely.</em>
-</p>
+<p align="center"><em>Learning continuously. Building practically. Practicing responsibly.</em></p>
