@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>CSE Student | Cybersecurity Learner | Aspiring Penetration Tester</strong>
+  <strong>CSE Student | Cybersecurity Learner | Aspiring Penetration Tester & Security Analyst</strong>
 </p>
 
 <p align="center">
