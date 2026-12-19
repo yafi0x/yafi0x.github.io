@@ -1,46 +1,94 @@
 'use strict';
+
 const PROJECTS = [
   {
-    title: 'ReconX — Reconnaissance Toolkit',
-    description: 'A Python-based toolkit for DNS and WHOIS lookups, passive Certificate Transparency subdomain discovery, TLS inspection, HTTPS security-header checks, and web technology fingerprinting.',
-    objective: 'Practice reconnaissance and understand publicly observable information during authorized security assessments.',
-    methodology: 'Combines passive data sources and targeted HTTPS checks, with CLI and PySide6 desktop interfaces plus JSON and HTML reports.',
+    title: 'ReconX — Reconnaissance & Automation Toolkit',
+    status: 'Developed',
+    description: 'A Python-based toolkit for DNS and WHOIS information gathering, passive subdomain discovery through multiple Certificate Transparency providers, TLS inspection, HTTPS security-header analysis, and web technology fingerprinting.',
+    objective: 'Practice reconnaissance and support learning and authorized security assessments.',
+    methodology: 'Includes command-line and PySide6 desktop interfaces, provider-resilient CT discovery, and JSON and HTML report generation.',
     tech: ['Python', 'PySide6', 'Rich', 'Pytest'],
     repo: 'https://github.com/yafi0x/ReconX'
   },
   {
+    title: 'Travel Agency Management System',
+    status: 'Completed',
+    description: 'A software development project focused on building a management application for travel-agency workflows.',
+    objective: 'Apply programming, object-oriented design, and database concepts to a practical application.',
+    methodology: 'Developed as a hands-on application project.',
+    tech: ['Python', 'PySide6', 'SQLite']
+  },
+  {
+    title: 'Library & Student Management Systems',
+    status: 'In progress',
+    description: 'Two ongoing application projects focused on managing library-related and student-related records.',
+    objective: 'Strengthen application development, data handling, and database skills through practical implementation.',
+    methodology: 'Currently under development.',
+    tech: ['Python', 'SQLite', 'OOP']
+  },
+  {
     title: 'Personal Portfolio Website',
-    description: 'A responsive static website presenting my background, technical interests, and project work.',
-    objective: 'Provide a clear, accessible overview of my learning journey and software projects.',
-    methodology: 'Built with semantic HTML, CSS, and vanilla JavaScript, with responsive navigation and project cards.',
+    status: 'Published',
+    description: 'A responsive personal website presenting my background, technical skills, cybersecurity interests, and software projects.',
+    objective: 'Create a central place to document my work and learning journey.',
+    methodology: 'Built with semantic HTML, custom CSS, and vanilla JavaScript.',
     tech: ['HTML', 'CSS', 'JavaScript'],
     repo: 'https://github.com/yafi0x/yafi0x.github.io'
   }
 ];
-const CERTS = [];
-const $ = s => document.querySelector(s);
-const el = (t,c,h) => {const e=document.createElement(t); if(c)e.className=c; e.innerHTML=h||''; return e;};
-const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const $ = selector => document.querySelector(selector);
+const escapeHTML = value => String(value).replace(/[&<>"]/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'
+}[char]));
+
 const grid = $('#projectGrid');
-if (PROJECTS.length) {
-  PROJECTS.forEach(p => grid.append(el('article','card proj',
-    `<h4>${esc(p.title)}</h4><p>${esc(p.description)}</p>
-     <dl><div><dt>Objective</dt><dd>${esc(p.objective)}</dd></div><div><dt>Methodology</dt><dd>${esc(p.methodology)}</dd></div></dl>
-     <div class="tags">${(p.tech||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-     ${p.repo?`<a class="link" href="${esc(p.repo)}" target="_blank" rel="noopener noreferrer">View on GitHub</a>`:''}`)));
-} else 
-  grid.append(el('p','empty','Project write-ups and lab documentation are published on <a href="https://github.com/yafi0x" target="_blank" rel="noopener noreferrer">GitHub</a>.'));
+PROJECTS.forEach(project => {
+  const card = document.createElement('article');
+  card.className = 'card proj';
+  const status = project.status ? `<span class="project-status">${escapeHTML(project.status)}</span>` : '';
+  const tags = (project.tech || []).map(tech => `<span>${escapeHTML(tech)}</span>`).join('');
+  const link = project.repo
+    ? `<a class="link" href="${escapeHTML(project.repo)}" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>`
+    : '';
+  card.innerHTML = `
+    <div class="project-heading"><h4>${escapeHTML(project.title)}</h4>${status}</div>
+    <p>${escapeHTML(project.description)}</p>
+    <dl>
+      <div><dt>Objective</dt><dd>${escapeHTML(project.objective)}</dd></div>
+      <div><dt>Work</dt><dd>${escapeHTML(project.methodology)}</dd></div>
+    </dl>
+    <div class="tags">${tags}</div>
+    ${link}`;
+  grid.append(card);
+});
 
+const burger = $('.burger');
+const menu = $('#menu');
+burger.addEventListener('click', () => {
+  const isOpen = menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', String(isOpen));
+});
+menu.addEventListener('click', event => {
+  if (event.target.closest('a')) {
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }
+});
 
-$('#certs').append(el('li','',CERTS.length ? CERTS.map(([n,i,y])=>`${esc(n)}, ${esc(i)} (${esc(y)})`).join('<br>') : 'Certifications will be listed here once verified.'));
+const links = [...menu.querySelectorAll('a')];
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        links.forEach(link => link.classList.toggle('on', link.hash === `#${entry.target.id}`));
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
+}
 
-const burger = $('.burger'), menu = $('#menu');
-burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);});
-menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded',false);}});
-const links=[...menu.querySelectorAll('a')];
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
-document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
-const top=$('#top');
-addEventListener('scroll',()=>top.classList.toggle('show',scrollY>600),{passive:true});
-top.addEventListener('click',()=>scrollTo({top:0}));
-$('#yr').textContent=new Date().getFullYear();
+const backToTop = $('#top');
+addEventListener('scroll', () => backToTop.classList.toggle('show', scrollY > 600), { passive: true });
+backToTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+$('#yr').textContent = new Date().getFullYear();
