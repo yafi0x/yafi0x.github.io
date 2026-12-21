@@ -11,14 +11,6 @@ const PROJECTS = [
     repo: 'https://github.com/yafi0x/ReconX'
   },
   {
-    title: 'Student Management System',
-    status: 'In progress',
-    description: 'An application project focused on managing student-related records.',
-    objective: 'Strengthen application development, data handling, and database skills through practical implementation.',
-    methodology: 'Currently under development.',
-    tech: ['Python', 'SQLite', 'OOP']
-  },
-  {
     title: 'Personal Portfolio Website',
     status: 'Published',
     description: 'A responsive personal website presenting my background, technical skills, cybersecurity interests, and software projects.',
