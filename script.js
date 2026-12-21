@@ -11,17 +11,9 @@ const PROJECTS = [
     repo: 'https://github.com/yafi0x/ReconX'
   },
   {
-    title: 'Travel Agency Management System',
-    status: 'Completed',
-    description: 'A software development project focused on building a management application for travel-agency workflows.',
-    objective: 'Apply programming, object-oriented design, and database concepts to a practical application.',
-    methodology: 'Developed as a hands-on application project.',
-    tech: ['Python', 'PySide6', 'SQLite']
-  },
-  {
-    title: 'Library & Student Management Systems',
+    title: 'Student Management System',
     status: 'In progress',
-    description: 'Two ongoing application projects focused on managing library-related and student-related records.',
+    description: 'An application project focused on managing student-related records.',
     objective: 'Strengthen application development, data handling, and database skills through practical implementation.',
     methodology: 'Currently under development.',
     tech: ['Python', 'SQLite', 'OOP']
@@ -38,7 +30,7 @@ const PROJECTS = [
 ];
 
 const $ = selector => document.querySelector(selector);
-const escapeHTML = value => String(value).replace(/[&<>"]/g, char => ({
+const escapeHTML = value => String(value).replace(/[&<>\"]/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'
 }[char]));
 
