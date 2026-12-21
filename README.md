@@ -30,7 +30,6 @@ This portfolio presents my programming skills, cybersecurity knowledge, tools, a
 ## Projects
 
 - **[ReconX](https://github.com/yafi0x/ReconX):** Python reconnaissance and automation toolkit with CLI and PySide6 desktop interfaces, multiple Certificate Transparency providers, TLS inspection, security-header analysis, and JSON/HTML reports.
-- **Student Management System:** Application project currently in progress.
 - **[Personal Portfolio Website](https://yafi0x.github.io/):** Responsive website built with HTML, CSS, and JavaScript.
 
 ## Education
