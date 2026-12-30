@@ -2,6 +2,15 @@
 
 const PROJECTS = [
   {
+    title: 'Linux Security Hardening & Purple Team Validation',
+    status: 'Completed',
+    description: 'An Ansible-driven Ubuntu Server 24.04 hardening lab assessed against the CIS Level 1 Server benchmark, with controlled SSH authentication testing from Kali.',
+    objective: 'Harden a Linux server, verify the effective security configuration, document benchmark exceptions, and correlate selected authentication events across host logs.',
+    methodology: 'Automated SSH, PAM, UFW, sysctl, AppArmor, auditd, GRUB and filesystem controls. Final privileged OpenSCAP assessment achieved a 98.33% applicable-rule pass rate (353 pass, 6 documented exceptions, 0 errors). Two SSH scenarios were rejected and correlated with Ubuntu journal, authentication and auditd records.',
+    tech: ['Ubuntu Server 24.04', 'Kali Linux', 'Ansible', 'OpenSCAP', 'auditd', 'UFW', 'AppArmor'],
+    repo: 'https://github.com/yafi0x/linux-security-hardening-purple-team'
+  },
+  {
     title: 'ReconX — Reconnaissance & Automation Toolkit',
     status: 'Developed',
     description: 'A Python-based toolkit for DNS and WHOIS information gathering, passive subdomain discovery through multiple Certificate Transparency providers, TLS inspection, HTTPS security-header analysis, and web technology fingerprinting.',
