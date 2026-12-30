@@ -29,6 +29,7 @@ This portfolio presents my programming skills, cybersecurity knowledge, tools, a
 
 ## Projects
 
+- **[Linux Security Hardening & Purple Team Validation](https://github.com/yafi0x/linux-security-hardening-purple-team):** Ansible-based Ubuntu 24.04 hardening lab with a 98.33% applicable CIS Level 1 Server pass rate, six documented exceptions, and two SSH attack-to-log validation scenarios using Kali, Ubuntu logs and auditd.
 - **[ReconX](https://github.com/yafi0x/ReconX):** Python reconnaissance and automation toolkit with CLI and PySide6 desktop interfaces, multiple Certificate Transparency providers, TLS inspection, security-header analysis, and JSON/HTML reports.
 - **[Personal Portfolio Website](https://yafi0x.github.io/):** Responsive website built with HTML, CSS, and JavaScript.
 
